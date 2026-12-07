@@ -1,6 +1,5 @@
 # MonEspaceParent
-
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.3.17.
+Espace parent permettant de suivre la scolarité de ses enfants, avec un chatbot interactif basé sur le RAG (Retrieval-Augmented Generation) et une bibliothèque de ressources de révision. Le chatbot interroge une base de connaissances (cours, exercices, ressources pédagogiques) via un questionnaire remplit par le parent, puis génère des réponses fiables et contextualisées, ce qui réduit les hallucinations du modèle.
 
 ## Development server
 
